@@ -113,7 +113,6 @@ const CyberChat = ({ initialScore = 0 }) => {
               <div style={{ fontWeight:700, fontSize:14 }}>Sentinel Assistant</div>
               <div style={{ fontSize:11, color:'#64748b' }}>AI-powered cyber guide</div>
             </div>
-            <span style={s.badge}>Score: {score}</span>
           </div>
 
           {/* Messages */}

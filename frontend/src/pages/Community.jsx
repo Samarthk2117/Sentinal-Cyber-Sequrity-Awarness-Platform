@@ -221,7 +221,7 @@ const Community = () => {
         </section>
       </main>
 
-      <button onClick={() => setIsModalOpen(true)} className="btn-primary fixed bottom-7 right-6 z-40 rounded-full p-4 sm:right-8">
+      <button onClick={() => setIsModalOpen(true)} className="btn-primary fixed bottom-7 right-24 z-40 rounded-full p-4 sm:right-28">
         <Plus size={30} />
       </button>
 
